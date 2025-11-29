@@ -1,4 +1,4 @@
-name = "ghost-cloudflare-cache-purge"
+name = "purge-cache"
 
 main = "src/index.js"
 
